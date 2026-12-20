@@ -17,7 +17,7 @@ Odprite `index.html` ali mapo postrezite s poljubnim statičnim spletnim strežn
 
 ## Vsebina in preverjanje
 
-Vgrajenih je 24 običajnih križank (144 besednih vnosov), 6 finalnih naborov (36 vnosov) ter 200 vprašanj za črke — po 8 za vsako od 25 črk slovenske abecede. Koda ob zagonu preveri opise, dovoljene črke, enoličnost vprašanj, križanja in veljavnost finalnih mrež.
+Vgrajenih je 24 običajnih križank (144 besednih vnosov), 6 finalnih naborov (36 vnosov) ter 200 vsebinskih vprašanj — po 8 za vsako od 25 črk slovenske abecede. Vsako vprašanje z opisom pojma vodi do njegove začetne črke; zbirka vključuje naravoslovje, kraje, kulturo, šport in vsakdanje znanje. Koda ob zagonu preveri število vprašanj, ujemanje odgovora z začetnico, enoličnost vprašanj, opise, križanja in veljavnost finalnih mrež.
 
 ## Datoteke
 
