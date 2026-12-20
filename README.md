@@ -1,21 +1,26 @@
-# Črka po črko
+# Črka po črko v2
 
-Spletna družabna besedna igra v slovenščini. Igra se izvaja v brskalniku in ne potrebuje uporabniškega računa.
+**Made by Markec** — samostojna slovenska družabna besedna igra za brskalnik.
 
 ## Zagon
 
-Odprite `index.html` v brskalniku ali postrezite mapo s poljubnim statičnim spletnim strežnikom. Projekt nima korakov gradnje ali zunanjih odvisnosti.
+Odprite `index.html` ali mapo postrezite s poljubnim statičnim spletnim strežnikom. Projekt ne potrebuje gradnje, strežnika za igro ali zunanjih odvisnosti.
 
-## Igranje
+## Načini in potek
 
-Na voljo so načini Sam proti računalniku, Družina na isti napravi in Dnevna križanka. Rezultati in nadaljevanje se shranjujejo v lokalni shrambi brskalnika. Igra nima spletnega večigralstva ali spletne lestvice.
+- Sam proti računalniku: en človek in eden ali dva računalniška tekmeca.
+- Družina na isti napravi: dva, trije ali štirje igralci.
+- Dnevna križanka: datum in izbor križanke sta določena po časovnem pasu Europe/Ljubljana.
+- Več krogov: ena, tri ali pet križank; po krogu se prikaže lestvica, zmagovalec pa igra finale s petimi izbranimi črkami.
+- Rezultati, nastavitve in nadaljevanje se hranijo samo v lokalni shrambi brskalnika. Igra nima prijav, spletne lestvice ali spletnega večigralstva.
 
-## Vsebina
+## Vsebina in preverjanje
 
-Vgrajenih je 24 kompletov besed, skupaj 144 besednih vnosov. Vprašanje za črko temelji na njenem mestu v slovenski abecedi. Besedni nabori so trenutno prikazani kot vrstice in še niso sestavljeni v prave križajoče se mreže.
+Vgrajenih je 24 običajnih križank (144 besednih vnosov), 6 finalnih naborov (36 vnosov) ter 200 vprašanj za črke — po 8 za vsako od 25 črk slovenske abecede. Koda ob zagonu preveri opise, dovoljene črke, enoličnost vprašanj, križanja in veljavnost finalnih mrež.
 
 ## Datoteke
 
-- `index.html` – stran, metapodatki in povezave do virov
-- `style.css` – odzivni videz
-- `game.js` – vmesnik, podatki in osnovna logika igre
+- `index.html` — stran, naslov, opis in metapodatki za deljenje
+- `share.svg` — slika za deljenje
+- `style.css` — odzivna postavitev in igralni elementi
+- `game.js` — vsebina, preverjanje in logika igre
