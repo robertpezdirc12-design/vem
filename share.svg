@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1534"/><stop offset="1" stop-color="#18336c"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203e7d"/><stop offset="1" stop-color="#172d60"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020817" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1090" cy="32" r="270" fill="#ffffff" opacity=".035"/><circle cx="100" cy="625" r="250" fill="#ffcc4d" opacity=".045"/>
+  <rect x="50" y="48" width="1100" height="534" rx="38" fill="none" stroke="#ffcc4d" stroke-opacity=".5" stroke-width="2"/>
+  <g filter="url(#shadow)" transform="rotate(-8 864 312)"><rect x="770" y="190" width="160" height="208" rx="22" fill="url(#card)" stroke="#ffcc4d" stroke-width="5"/><text x="850" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-size="112" font-weight="800" fill="#fff">Č</text></g>
+  <g filter="url(#shadow)" transform="rotate(7 1010 292)"><rect x="930" y="126" width="160" height="208" rx="22" fill="#ffcc4d"/><text x="1010" y="266" text-anchor="middle" font-family="Arial,sans-serif" font-size="112" font-weight="800" fill="#10204a">?</text></g>
+  <g filter="url(#shadow)" transform="rotate(4 878 444)"><rect x="798" y="370" width="160" height="160" rx="22" fill="#f7f9ff"/><text x="878" y="478" text-anchor="middle" font-family="Arial,sans-serif" font-size="88" font-weight="800" fill="#10204a">A</text></g>
+  <text x="110" y="182" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#ffcc4d">DRUŽABNA BESEDNA IGRA</text>
+  <text x="104" y="290" font-family="Arial,sans-serif" font-size="76" font-weight="800" fill="#fff">Črka po črko</text>
+  <text x="110" y="352" font-family="Arial,sans-serif" font-size="30" fill="#d4ddf2">Ugibaj. Zberi črke. Reši besedo.</text>
+  <rect x="108" y="412" width="238" height="58" rx="29" fill="#ffcc4d"/>
+  <text x="227" y="450" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#10204a">IGRAJ Z DRUŽINO</text>
+  <text x="110" y="532" font-family="Arial,sans-serif" font-size="21" fill="#aebde0">Made by Markec</text>
+</svg>
